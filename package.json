@@ -44,6 +44,9 @@
   "overrides": {
     "node-notifier": {
       "uuid": "^11.1.1"
-    }
+    },
+    "brace-expansion@<1.1.22": "^1.1.22",
+    "glob@>=9 <14.0.7": "^14.0.7",
+    "minimatch@>=7 <11.0.10": "^11.0.10"
   }
 }
